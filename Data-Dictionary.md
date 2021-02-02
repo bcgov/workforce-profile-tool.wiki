@@ -1,0 +1,39 @@
+# Workforce Profile Data Dictionary
+
+## Common concepts
+
+### Ministry Keys
+
+Each ministry has a unique `Ministry_Key`. This key is a string, to a maximum of 4 characters long.
+
+### Employee Types
+
+There are three possible values for the `Employee_Type`:
+
+* `REG`: Regular employees
+* `AUX`: Auxiliary employees
+* `ALL`: All employees (`REG` + `AUX`)
+
+Note that the value for `ALL`, even though it could be calculated from `REG` and `AUX`, is included in the data sets. This is primarily for the sake of ease of ingestion of data into the app.
+
+## Employee Counts
+
+|Column|Type|Comment|
+|---|---|---|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Employee_Type`|String|A valid Employee Type|
+|`Employee_Count`|Integer|The count of employees of the specified type in the specified ministry|
+
+
+### Sample data
+
+```
+Ministry_Key,Employee_Type,Employee_Count
+AEST,ALL,357
+AEST,AUX,22
+AEST,REG,335
+AG,ALL,3283
+AG,AUX,161
+AG,REG,3122
+...
+``` 
