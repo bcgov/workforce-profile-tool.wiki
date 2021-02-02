@@ -19,13 +19,14 @@ Note that the value for `ALL`, even though it could be calculated from `REG` and
 ## Employee Counts
 
 |Column|Type|Comment|
-|---|---|---|
+|:--|:--|:--|
 |`Ministry_Key`|String|A valid Ministry Key|
 |`Employee_Type`|String|A valid Employee Type|
 |`Employee_Count`|Integer|The count of employees of the specified type in the specified ministry|
 
-
 ### Sample data
+
+[Full 2018 data file](https://github.com/bcgov/workforce-profile-tool/blob/master/public/data/2018/WP2018_EmpCounts.csv)
 
 ```
 Ministry_Key,Employee_Type,Employee_Count
@@ -37,3 +38,4 @@ AG,AUX,161
 AG,REG,3122
 ...
 ``` 
+
