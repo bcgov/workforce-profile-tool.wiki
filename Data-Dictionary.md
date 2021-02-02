@@ -18,6 +18,8 @@ Note that the value for `ALL`, even though it could be calculated from `REG` and
 
 ## Employee Counts
 
+This file contains employee counts across government, by ministry and employee type.
+
 |Column|Type|Comment|
 |:--|:--|:--|
 |`Ministry_Key`|String|A valid Ministry Key|
@@ -39,3 +41,22 @@ AG,REG,3122
 ...
 ``` 
 
+## Ministry Keys
+
+This file contains full names of each of the ministries.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Ministry_Title`|String|The full name (for display in-app) of the ministry|
+
+### Sample data
+
+[Full 2018 data file](https://github.com/bcgov/workforce-profile-tool/blob/master/public/data/2018/WP2018_MinistryKey.csv)
+
+```
+Ministry_Key,Ministry_Title
+BCPS,BC Public Service
+AEST,"Advanced Education, Skills and Training"
+...
+``` 
