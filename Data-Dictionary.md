@@ -2,11 +2,11 @@
 
 ## Common concepts
 
-### Ministry Keys
+### `Ministry_Key` columns
 
 Each ministry has a unique `Ministry_Key`. This key is a string, to a maximum of 4 characters long.
 
-### Employee Types
+### `Employee_Type` columns
 
 There are three possible values for the `Employee_Type`:
 
