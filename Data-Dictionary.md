@@ -1,4 +1,4 @@
-# Workforce Profile Data Dictionary
+# Workforce Profile Tool Data Dictionary
 
 ## Common concepts
 
