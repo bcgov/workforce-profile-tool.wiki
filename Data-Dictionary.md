@@ -33,7 +33,7 @@ This file contains employee counts across government, by ministry and employee t
 |:--|:--|:--|
 |`Ministry_Key`|String|A valid Ministry Key|
 |`Employee_Type`|String|A valid Employee Type|
-|`Employee_Count`|Integer|The count of employees of the specified type in the specified ministry|
+|`Employee_Count`| Number |The count of employees of the specified type in the specified ministry|
 
 ### Sample data
 
@@ -75,9 +75,9 @@ This file compares the proportions of members of designated group in the provinc
 |`Ministry_Key`|String|A valid Ministry Key|
 |`Des_Grp`|String|A valid Designated Group|
 |`Employee_Type`|String|A valid Employee Type|
-|`Employees_BC_Population`|String|The proportion of the population of BC that is a member of the designated group|
-|`Available_Workforce_BCPS`|String|The proportion of the workforce available to work in the specified ministry that is a member of the designated group|
-|`Employees_BCPS`|String|The proportion of employees in the specified ministry that is a member of the designated group|
+|`Employees_BC_Population`| Number |The proportion of the population of BC that is a member of the designated group|
+|`Available_Workforce_BCPS`| Number |The proportion of the workforce available to work in the specified ministry that is a member of the designated group|
+|`Employees_BCPS`| Number |The proportion of employees in the specified ministry that is a member of the designated group|
 
 ### Sample data
 
@@ -107,9 +107,9 @@ This file shows how the proportion of members of designated groups in ministries
 |`Ministry_Key`|String|A valid Ministry Key|
 |`Des_Grp`|String|A valid Designated Group|
 |`Employee_Type`|String|A valid Employee Type|
-|`2015_pc`|String|The proportion of employees in the designated group in 2015|
-|`2018_pc`|String|The proportion of employees in the designated group in 2018|
-|`2018_hired_ct`|String|The number of employees in the designated group hired in 2018|
+|`2015_pc`| Number |The proportion of employees in the designated group in 2015|
+|`2018_pc`| Number |The proportion of employees in the designated group in 2018|
+|`2018_hired_ct`| Number |The number of employees in the designated group hired in 2018|
 
 ### Sample data
 
@@ -130,26 +130,6 @@ BCPS,WOM,REG,61.2,61.7,4935
 ...
 ``` 
 
-## Ministry Name Mapping
-
-This file maps Ministry Keys to the full name of the ministry.
-
-|Column|Type|Comment|
-|:--|:--|:--|
-|`Ministry_Key`|String|A valid Ministry Key|
-|`Ministry_Title`|String|The full name of the ministry|
-
-### Sample data
-
-```
-Ministry_Key,Ministry_Title
-BCPS,BC Public Service
-AEST,"Advanced Education, Skills and Training"
-AG,Attorney General
-AGRI,Agriculture
-...
-``` 
-
 ## Representation by Occupation and Region
 
 This file breaks down representation of designated groups by occupation and by region, including subtotal by occupation type and grand totals.
@@ -162,13 +142,13 @@ This file breaks down representation of designated groups by occupation and by r
 |`Variable_Type`|String|The type of the variable; see below|
 |`Occupation_Type`|String|If `Variable_Type` is "Occupation", the type of the occupation: either "Management", "NonManagement", "SubTotal_Mngt", or "SubTotal_NonMngt"; if `Variable_Type` is "Total", then "Total"; otherwise, empty|
 |`Occupation_Region_Group`|String|If `Variable_Type` is "Occupation", the name of the occupation; if `Variable_Type` is "Region", the name of the region; if `Variable_Type` is "Total", then "Total"; otherwise, empty|
-|`DesGrp_Count_ORG`|String|The count of people in the designated group|
-|`NonDesGrp_Count_ORG`|String|The count of people not in the designated group|
-|`Total_Count_ORG`|String|The total count of people|
-|`DesGrp_Percent_ORG`|String|The percentage of people in the designated group actually employed in government|
-|`DesGrp_Percent_AvailableWorkforce`|String|The percentage of people in the designated group available in the workforce at large|
-|`DesGrp_Count_Expected`|String|The count of people in the designated group that are expected, based on the available workforce|
-|`DesGrp_Count_Shortfall`|String|The shortfall (if any) between `DesGrp_Count_Expected` and `DesGrp_Count_ORG`; if the shortfall is zero or less, empty|
+|`DesGrp_Count_ORG`|Number|The count of people in the designated group|
+|`NonDesGrp_Count_ORG`| Number |The count of people not in the designated group|
+|`Total_Count_ORG`| Number |The total count of people|
+|`DesGrp_Percent_ORG`| Number |The percentage of people in the designated group actually employed in government|
+|`DesGrp_Percent_AvailableWorkforce`| Number |The percentage of people in the designated group available in the workforce at large|
+|`DesGrp_Count_Expected`| Number |The count of people in the designated group that are expected, based on the available workforce|
+|`DesGrp_Count_Shortfall`| Number |The shortfall (if any) between `DesGrp_Count_Expected` and `DesGrp_Count_ORG`; if the shortfall is zero or less, empty|
 
 ### Sample data
 
