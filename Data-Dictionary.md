@@ -68,7 +68,7 @@ AEST,"Advanced Education, Skills and Training"
 
 ## Comparison
 
-This file compares the proportion of each designated group in the province as a whole, in the available workforce, and in the specified ministry, broken down by employee type.
+This file compares the proportions of members of designated group in the province as a whole, in the available workforce, and in the specified ministry, broken down by ministry and employee type.
 
 |Column|Type|Comment|
 |:--|:--|:--|
@@ -95,5 +95,37 @@ BCPS,IND,AUX,5.9,4.8,4.5
 BCPS,DIS,AUX,5.6,5.2,3.8
 BCPS,VM,AUX,30.3,21.2,14.2
 BCPS,WOM,AUX,51,69.5,42.2
+...
+``` 
+
+## Indicators of Progress
+
+This file shows how the proportion of members of designated groups in ministries and employee types changed between survey years.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Des_Grp`|String|A valid Designated Group|
+|`Employee_Type`|String|A valid Employee Type|
+|`2015_pc`|String|The proportion of employees in the designated group in 2015|
+|`2018_pc`|String|The proportion of employees in the designated group in 2018|
+|`2018_hired_ct`|String|The number of employees in the designated group hired in 2018|
+
+### Sample data
+
+```
+Ministry_Key,Des_Grp,Employee_Type,2015_pc,2018_pc,2018_hired_ct
+BCPS,DIS,ALL,4.1,5.0,378
+BCPS,DIS,AUX,3.6,6.8,75
+BCPS,DIS,REG,4.2,5.0,303
+BCPS,IND,ALL,3.3,4.3,384
+BCPS,IND,AUX,4.5,7.4,84
+BCPS,IND,REG,3.3,4.2,300
+BCPS,VM,ALL,14.8,17.0,1564
+BCPS,VM,AUX,15.3,18.9,202
+BCPS,VM,REG,14.8,16.9,1362
+BCPS,WOM,ALL,61.6,62.1,5783
+BCPS,WOM,AUX,69.3,68.3,848
+BCPS,WOM,REG,61.2,61.7,4935
 ...
 ``` 
