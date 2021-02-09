@@ -4,7 +4,7 @@
 
 #### `Ministry_Key` columns
 
-Each ministry has a unique `Ministry_Key`. This key is a string, to a maximum of 4 characters long.
+Each ministry has a unique `Ministry_Key`. This key is a string, to a maximum of 4 characters long. The BCPS as a whole is represented by `BCPS`.
 
 #### `Employee_Type` columns
 
@@ -37,8 +37,6 @@ This file contains employee counts across government, by ministry and employee t
 
 ### Sample data
 
-[Full 2018 data file](https://github.com/bcgov/workforce-profile-tool/blob/master/public/data/2018/WP2018_EmpCounts.csv)
-
 ```
 Ministry_Key,Employee_Type,Employee_Count
 AEST,ALL,357
@@ -61,11 +59,41 @@ This file contains full names of each of the ministries.
 
 ### Sample data
 
-[Full 2018 data file](https://github.com/bcgov/workforce-profile-tool/blob/master/public/data/2018/WP2018_MinistryKey.csv)
-
 ```
 Ministry_Key,Ministry_Title
 BCPS,BC Public Service
 AEST,"Advanced Education, Skills and Training"
+...
+``` 
+
+## Comparison
+
+This file compares the proportion of each designated group in the province as a whole, in the available workforce, and in the specified ministry, broken down by employee type.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Des_Grp`|String|A valid Designated Group|
+|`Employee_Type`|String|A valid Employee Type|
+|`Employees_BC_Population`|String|The proportion of the population of BC that is a member of the designated group|
+|`Available_Workforce_BCPS`|String|The proportion of the workforce available to work in the specified ministry that is a member of the designated group|
+|`Employees_BCPS`|String|The proportion of employees in the specified ministry that is a member of the designated group|
+
+### Sample data
+
+```
+Ministry_Key,Des_Grp,Employee_Type,Employees_BC_Population,Available_Workforce_BCPS,Employees_BCPS
+BCPS,IND,ALL,5.9,5.1,4.3
+BCPS,DIS,ALL,5.6,5.1,5
+BCPS,VM,ALL,30.3,19.1,17
+BCPS,WOM,ALL,51,60.9,62.1
+BCPS,IND,REG,5.9,5.1,4.2
+BCPS,DIS,REG,5.6,5.1,5
+BCPS,VM,REG,30.3,19,16.9
+BCPS,WOM,REG,51,60.3,61.7
+BCPS,IND,AUX,5.9,4.8,4.5
+BCPS,DIS,AUX,5.6,5.2,3.8
+BCPS,VM,AUX,30.3,21.2,14.2
+BCPS,WOM,AUX,51,69.5,42.2
 ...
 ``` 
