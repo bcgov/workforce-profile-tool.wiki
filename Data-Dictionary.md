@@ -152,7 +152,7 @@ This file breaks down representation of designated groups by occupation and by r
 
 ### Sample data
 
-```CSV
+```
 BCPS,IND,ALL,Occupation,Management,Middle and Other Managers,99,2522,2656,3.8,6.1,161,62
 BCPS,IND,ALL,Occupation,Management,Professionals,480,10580,11529,4.3,4.4,,
 BCPS,IND,ALL,Occupation,Management,"Semi-professionals, Technicians",S,S,1373,S,10.9,,x
@@ -203,5 +203,26 @@ BCPS,IND,AUX,Region,,Victoria CMA,50,470,607,9.6,4.2,,
 BCPS,IND,REG,Region,,Other B.C. and Not Specified,543,8060,8929,6.3,5.5,,
 BCPS,IND,REG,Region,,Vancouver CMA,174,6047,6630,2.8,5.8,381,207
 BCPS,IND,REG,Region,,Victoria CMA,315,9571,10129,3.2,4.3,440,125
+...
+``` 
+
+## Representation by Ministry
+
+The proportion of people in each designated group, by ministry.
+
+**NB** This file is not super well-designed and the data could conceivably be pulled from other files...
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Des_Grp`|String|A valid Designated Group|
+|`BC Population`|String|The percentage (including % sign!) of people in this designated group in the provincial population|
+|`Advanced Education, Skills and Training`|String|The percentage of people in this designated group in this ministry|
+|...|One column per ministry...|
+
+### Sample data
+
+```CSV
+Des_Grp,BC Population,"Advanced Education, Skills and Training",Agriculture,Attorney General,...,Transportation and Infrastructure
+IND,5.90%,4.00%,3.50%,3.40%,...,4.10%
 ...
 ``` 
