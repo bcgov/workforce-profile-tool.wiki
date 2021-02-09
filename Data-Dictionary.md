@@ -1,5 +1,7 @@
 # Workforce Profile Tool Data Dictionary
 
+For the most part, the data files correspond to the related graphic or table on the Workforce Profile app itself, so it is recommended to refer to that tool in conjunction with these definitions: https://securesurveys.gov.bc.ca/ERAP/workforce-profiles/
+
 ### Common concepts
 
 #### `Ministry_Key` columns
@@ -25,46 +27,7 @@ There are (as of the 2018 data) 4 possible values for the `Des_Grp` (designated 
 * `VM`: Visible Minority
 * `WOM`: Women
 
-## Employee Counts
 
-This file contains employee counts across government, by ministry and employee type.
-
-|Column|Type|Comment|
-|:--|:--|:--|
-|`Ministry_Key`|String|A valid Ministry Key|
-|`Employee_Type`|String|A valid Employee Type|
-|`Employee_Count`| Number |The count of employees of the specified type in the specified ministry|
-
-### Sample data
-
-```
-Ministry_Key,Employee_Type,Employee_Count
-AEST,ALL,357
-AEST,AUX,22
-AEST,REG,335
-AG,ALL,3283
-AG,AUX,161
-AG,REG,3122
-...
-``` 
-
-## Ministry Keys
-
-This file contains full names of each of the ministries.
-
-|Column|Type|Comment|
-|:--|:--|:--|
-|`Ministry_Key`|String|A valid Ministry Key|
-|`Ministry_Title`|String|The full name (for display in-app) of the ministry|
-
-### Sample data
-
-```
-Ministry_Key,Ministry_Title
-BCPS,BC Public Service
-AEST,"Advanced Education, Skills and Training"
-...
-``` 
 
 ## Comparison
 
@@ -98,6 +61,29 @@ BCPS,WOM,AUX,51,69.5,42.2
 ...
 ``` 
 
+## Employee Counts
+
+This file contains employee counts across government, by ministry and employee type.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Employee_Type`|String|A valid Employee Type|
+|`Employee_Count`| Number |The count of employees of the specified type in the specified ministry|
+
+### Sample data
+
+```
+Ministry_Key,Employee_Type,Employee_Count
+AEST,ALL,357
+AEST,AUX,22
+AEST,REG,335
+AG,ALL,3283
+AG,AUX,161
+AG,REG,3122
+...
+``` 
+
 ## Indicators of Progress
 
 This file shows how the proportion of members of designated groups in ministries and employee types changed between survey years.
@@ -127,6 +113,66 @@ BCPS,VM,REG,14.8,16.9,1362
 BCPS,WOM,ALL,61.6,62.1,5783
 BCPS,WOM,AUX,69.3,68.3,848
 BCPS,WOM,REG,61.2,61.7,4935
+...
+``` 
+
+## Leadership
+
+This file contains data on the representation of designated groups in leadership positions.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Des_Grp`|String|A valid Designated Group|
+|`Executive`|String|The proportion of employees in the designated group in executive positions|
+|`Management_Band`|Number|The proportion of employees in the designated group in management band positions|
+|`Employees_BC_Population`|Number|The proportion of employees in the designated group in the provincial population|
+|`ALL_Available_Workforce`|Number|The proportion of employees in the designated group available in the workforce|
+|`ALL_BCPS`|Number|The proportion of employees in the designated group in the BCPS|
+
+### Sample data
+
+```
+Des_Grp,Executive,Management_Band,Employees_BC_Population,ALL_Available_Workforce,ALL_BCPS
+IND,2.5,3.3,5.9,5.1,4.3
+...
+```
+
+## Ministry Representation
+
+The proportion of people in each designated group, by ministry.
+
+**NB** This file is not super well-designed and the data could conceivably be pulled from other files.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Des_Grp`|String|A valid Designated Group|
+|`BC Population`|String|The percentage (including % sign!) of people in this designated group in the provincial population|
+|`Advanced Education, Skills and Training`|String|The percentage of people in this designated group in this ministry|
+|...|One column per ministry...|
+
+### Sample data
+
+```CSV
+Des_Grp,BC Population,"Advanced Education, Skills and Training",Agriculture,Attorney General,...,Transportation and Infrastructure
+IND,5.90%,4.00%,3.50%,3.40%,...,4.10%
+...
+``` 
+
+## Ministry Names
+
+This file contains full names of each of the ministries.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Ministry_Title`|String|The full name (for display in-app) of the ministry|
+
+### Sample data
+
+```
+Ministry_Key,Ministry_Title
+BCPS,BC Public Service
+AEST,"Advanced Education, Skills and Training"
 ...
 ``` 
 
@@ -203,26 +249,5 @@ BCPS,IND,AUX,Region,,Victoria CMA,50,470,607,9.6,4.2,,
 BCPS,IND,REG,Region,,Other B.C. and Not Specified,543,8060,8929,6.3,5.5,,
 BCPS,IND,REG,Region,,Vancouver CMA,174,6047,6630,2.8,5.8,381,207
 BCPS,IND,REG,Region,,Victoria CMA,315,9571,10129,3.2,4.3,440,125
-...
-``` 
-
-## Representation by Ministry
-
-The proportion of people in each designated group, by ministry.
-
-**NB** This file is not super well-designed and the data could conceivably be pulled from other files.
-
-|Column|Type|Comment|
-|:--|:--|:--|
-|`Des_Grp`|String|A valid Designated Group|
-|`BC Population`|String|The percentage (including % sign!) of people in this designated group in the provincial population|
-|`Advanced Education, Skills and Training`|String|The percentage of people in this designated group in this ministry|
-|...|One column per ministry...|
-
-### Sample data
-
-```CSV
-Des_Grp,BC Population,"Advanced Education, Skills and Training",Agriculture,Attorney General,...,Transportation and Infrastructure
-IND,5.90%,4.00%,3.50%,3.40%,...,4.10%
 ...
 ``` 
