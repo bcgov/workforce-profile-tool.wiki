@@ -129,3 +129,23 @@ BCPS,WOM,AUX,69.3,68.3,848
 BCPS,WOM,REG,61.2,61.7,4935
 ...
 ``` 
+
+## Ministry Name Mapping
+
+This file maps Ministry Keys to the full name of the ministry.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Ministry_Title`|String|The full name of the ministry|
+
+### Sample data
+
+```
+Ministry_Key,Ministry_Title
+BCPS,BC Public Service
+AEST,"Advanced Education, Skills and Training"
+AG,Attorney General
+AGRI,Agriculture
+...
+``` 
