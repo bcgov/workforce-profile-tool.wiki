@@ -210,7 +210,7 @@ BCPS,IND,REG,Region,,Victoria CMA,315,9571,10129,3.2,4.3,440,125
 
 The proportion of people in each designated group, by ministry.
 
-**NB** This file is not super well-designed and the data could conceivably be pulled from other files...
+**NB** This file is not super well-designed and the data could conceivably be pulled from other files.
 
 |Column|Type|Comment|
 |:--|:--|:--|
