@@ -2,13 +2,13 @@
 
 For the most part, the data files correspond to the related graphic or table on the Workforce Profile app itself, so it is recommended to refer to that tool in conjunction with these definitions: https://securesurveys.gov.bc.ca/ERAP/workforce-profiles/
 
-## Common concepts
+## Common Concepts
 
-### `Ministry_Key` columns
+### `Ministry_Key` Columns
 
 Each ministry has a unique `Ministry_Key`. This key is a string, to a maximum of 4 characters long. The BCPS as a whole is represented by `BCPS`.
 
-### `Employee_Type` columns
+### `Employee_Type` Columns
 
 There are three possible values for the `Employee_Type`:
 
@@ -18,7 +18,7 @@ There are three possible values for the `Employee_Type`:
 
 Note that the value for `ALL`, even though it could be calculated from `REG` and `AUX`, is included in the data sets. This is primarily for the sake of ease of ingestion of data into the app.
 
-### `Des_Grp` columns
+### `Des_Grp` Columns
 
 There are (as of the 2018 data) 4 possible values for the `Des_Grp` (designated group) column:
 
@@ -42,7 +42,7 @@ This file compares the proportions of members of designated group in the provinc
 |`Available_Workforce_BCPS`| Number |The proportion of the workforce available to work in the specified ministry that is a member of the designated group|
 |`Employees_BCPS`| Number |The proportion of employees in the specified ministry that is a member of the designated group|
 
-#### Sample data
+#### Sample Data
 
 ```
 Ministry_Key,Des_Grp,Employee_Type,Employees_BC_Population,Available_Workforce_BCPS,Employees_BCPS
@@ -71,7 +71,7 @@ This file contains employee counts across government, by ministry and employee t
 |`Employee_Type`|String|A valid Employee Type|
 |`Employee_Count`| Number |The count of employees of the specified type in the specified ministry|
 
-#### Sample data
+#### Sample Data
 
 ```
 Ministry_Key,Employee_Type,Employee_Count
@@ -96,7 +96,7 @@ This file shows how the proportion of members of designated groups in ministries
 |`2015_pc`| Number |The proportion of employees in the designated group in 2015|
 |`2018_pc`| Number |The proportion of employees in the designated group in 2018|
 
-#### Sample data
+#### Sample Data
 
 ```
 Ministry_Key,Des_Grp,Employee_Type,2015_pc,2018_pc
@@ -126,7 +126,7 @@ This file contains data on the representation of designated groups in leadership
 |`Executive`|String|The proportion of employees in the designated group in executive positions|
 |`Management_Band`|Number|The proportion of employees in the designated group in management band positions|
 
-#### Sample data
+#### Sample Data
 
 ```
 Employee_Type,Des_Grp,Executive,Management_Band
@@ -143,7 +143,7 @@ This file contains full names of each of the ministries.
 |`Ministry_Key`|String|A valid Ministry Key|
 |`Ministry_Title`|String|The full name (for display in-app) of the ministry|
 
-#### Sample data
+#### Sample Data
 
 ```
 Ministry_Key,Ministry_Title
@@ -171,7 +171,7 @@ This file breaks down representation of designated groups by occupation and by r
 |`DesGrp_Count_Expected`| Number |The count of people in the designated group that are expected, based on the available workforce|
 |`DesGrp_Count_Shortfall`| Number |The shortfall (if any) between `DesGrp_Count_Expected` and `DesGrp_Count_ORG`; if the shortfall is less than two, empty|
 
-#### Sample data
+#### Sample Data
 
 ```
 Ministry_Key,Des_Grp,Employee_Type,Variable_Type,Occupation_Region_Group,DesGrp_Count_ORG,NonDesGrp_Count_ORG,Total_Count_ORG,DesGrp_Percent_ORG,DesGrp_Percent_AvailableWorkforce,DesGrp_Count_Expected,DesGrp_Count_Shortfall
