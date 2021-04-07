@@ -117,7 +117,7 @@ BCPS,WOM,REG,61.2,61.7
 
 ### Leadership
 
-This file contains data on the representation of designated groups in leadership positions, by employee type.
+This file contains data on the representation of designated groups in leadership positions, by employee type, for BCPS overall.
 
 |Column|Type|Comment|
 |:--|:--|:--|
