@@ -84,6 +84,72 @@ AG,REG,3122
 ...
 ``` 
 
+### Flow
+
+This file contains data on the representation of designated groups in various staffing actions that occurred between survey years, by employee type, for BCPS overall.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Des_Grp`|String|A valid Designated Group|
+|`Employee_Type`|String|A valid Employee Type|
+|`Variable_Type`|String|The type of staffing action; hiring, promotions, or separations|
+|`Occupation_Region_Group`|String|A detailed description (for display in-app) of the staffing action, related to the `Variable_Type`|
+|`DesGrp_Count_ORG`|Number|The count of people in the designated group|
+|`NonDesGrp_Count_ORG`| Number |The count of people not in the designated group|
+|`Total_Count_ORG`| Number |The total count of people|
+|`DesGrp_Percent_ORG`| Number |The percentage of people in the designated group that underwent the staffing action|
+|`NonDesGrp_Percent_ORG`| Number |The percentage of people in the non-designated group that underwent the staffing action|
+
+#### Sample Data
+
+```
+Ministry_Key,Des_Grp,Employee_Type,Variable_Type,Display_Type,DesGrp_Count_ORG,NonDesGrp_Count_ORG,Total_Count_ORG,DesGrp_Percent_ORG,NonDesGrp_Percent_ORG
+BCPS,DIS,ALL,Hiring,Changed Status from Auxiliary to Regular,210,748,1371,21.9,78.1
+BCPS,DIS,ALL,Hiring,Hired from Outside,912,3081,8096,22.8,77.2
+BCPS,DIS,ALL,Hiring,Total Hires to Organization,1122,3829,9467,22.7,77.3
+BCPS,DIS,ALL,Promotions,Promoted from Other Organization,360,1165,1952,23.6,76.4
+BCPS,DIS,ALL,Promotions,Promoted Within Same Organization,1214,5083,8180,19.3,80.7
+BCPS,DIS,ALL,Promotions,Total Promotions,1574,6248,10132,20.1,79.9
+BCPS,DIS,ALL,Separations,Changed Status from Auxiliary to Regular,210,748,1371,21.9,78.1
+BCPS,DIS,ALL,Separations,Left BC Government,129,306,7053,29.7,70.3
+BCPS,DIS,ALL,Separations,Total Separations,339,1054,8424,24.3,75.7
+...
+``` 
+
+### Hiring
+
+This file contains counts of designated groups that have been hired between survey years, by ministry and employee type.
+
+|Column|Type|Comment|
+|:--|:--|:--|
+|`Ministry_Key`|String|A valid Ministry Key|
+|`Des_Grp`|String|A valid Designated Group|
+|`Employee_Type`|String|A valid Employee Type|
+|`Variable_Type`|String|The type of staffing action (always "Hiring")|
+|`Occupation_Region_Group`|String|A detailed description (for display in-app) of the staffing action (always "Total Hires to Organization")|
+|`DesGrp_Count_ORG`|Number|The count of people in the designated group|
+|`Total_Count_ORG`| Number|The total count of people hired|
+
+#### Sample Data
+
+```
+Ministry_Key,Des_Grp,Employee_Type,Variable_Type,Display_Type,DesGrp_Count_ORG,Total_Count_ORG
+AEST,DIS,ALL,Hiring,Total Hires to Organization,45,225
+AEST,DIS,AUX,Hiring,Total Hires to Organization,12,64
+AEST,DIS,REG,Hiring,Total Hires to Organization,33,161
+AEST,IND,ALL,Hiring,Total Hires to Organization,7,225
+AEST,IND,AUX,Hiring,Total Hires to Organization,3,64
+AEST,IND,REG,Hiring,Total Hires to Organization,4,161
+AEST,VM,ALL,Hiring,Total Hires to Organization,32,225
+AEST,VM,AUX,Hiring,Total Hires to Organization,8,64
+AEST,VM,REG,Hiring,Total Hires to Organization,24,161
+AEST,WOM,ALL,Hiring,Total Hires to Organization,119,225
+AEST,WOM,AUX,Hiring,Total Hires to Organization,27,64
+AEST,WOM,REG,Hiring,Total Hires to Organization,92,161
+...
+```
+
 ### Indicators of Progress
 
 This file shows how the proportion of members of designated groups in ministries and employee types changed between survey years. 
