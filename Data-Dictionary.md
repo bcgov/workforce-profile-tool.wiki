@@ -20,12 +20,13 @@ Note that the value for `ALL`, even though it could be calculated from `REG` and
 
 ### `Des_Grp` Columns
 
-There are (as of the 2018 data) 4 possible values for the `Des_Grp` (designated group) column:
+There are (as of the 2024 data) 5 possible values for the `Des_Grp` (designated group) column:
 
 * `IND`: Indigenous
 * `DIS`: Persons with Disabilities
 * `VM`: Visible Minority
 * `WOM`: Women
+* `2SLGBTQPLUS` : 2SLGBTQ+
 
 ## Data Files
 
