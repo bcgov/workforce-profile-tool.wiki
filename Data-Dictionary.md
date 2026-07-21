@@ -1,6 +1,6 @@
 # Workforce Profile Tool Data Dictionary
 
-For the most part, the data files correspond to the related graphic or table on the Workforce Profile app itself, so it is recommended to refer to that tool in conjunction with these definitions: https://erap.apps.gov.bc.ca/workforceprofiles
+It is recommended to refer to the data files in conjunction with these definitions: https://catalogue.data.gov.bc.ca/dataset/bc-public-service-workforce-profiles
 
 ## Common Concepts
 
